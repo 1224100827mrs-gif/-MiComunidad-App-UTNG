@@ -1,0 +1,12 @@
+# CONFIGURACIÓN PARA DESARROLLADORES
+# 1. Copiar este archivo a 'local.properties'
+# 2. NO subir 'local.properties' a GitHub
+# 3. Usar TUS propias API Keys
+
+# Google Maps API Key
+# Obtener en: https://console.cloud.google.com/google/maps-apis
+MAPS_API_KEY=TU_CLAVE_DE_GOOGLE_MAPS_AQUI
+
+# Configuración Firebase
+# Descargar google-services.json de Firebase Console
+# y colocar en app/google-services.json

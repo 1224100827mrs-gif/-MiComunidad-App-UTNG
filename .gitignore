@@ -1,0 +1,21 @@
+﻿# Secrets
+local.properties
+*.keystore
+*.jks
+google-services.json
+firebase-config.json
+
+# Android
+*.apk
+*.ap_
+*.aab
+build/
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Mi Comunidad</string>
+    <string name="google_maps_key">TU_API_KEY_DE_GOOGLE_MAPS</string>
+
+    <!-- Mensajes de la aplicación -->
+    <string name="error_conexion">Error de conexión</string>
+    <string name="error_ubicacion">Error al obtener ubicación</string>
+    <string name="exito_reporte_creado">Reporte creado exitosamente</string>
+    <string name="error_crear_reporte">Error al crear reporte</string>
+    <string name="titulo_crear_reporte">Crear Reporte</string>
+    <string name="titulo_mapa">Mapa de Reportes</string>
+    <string name="titulo_mis_reportes">Mis Reportes</string>
+</resources>
